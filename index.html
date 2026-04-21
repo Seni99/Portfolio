@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura | Creative Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <nav class="navbar">
+        <div class="logo">Inés<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="pre-title">Creative Developer</span>
+            <h1 class="floating-aura">Inés Pato</h1>
+            <p class="subtitle">Diseñando experiencias.</p>
+            <a href="#proyectos" class="btn-glass">Explorar Portfolio</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="proyectos" class="section-padding">
+            <h2 class="section-title">Proyectos <span>Seleccionados</span></h2>
+            <div class="gallery">
+                <div class="glass-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=600');"></div>
+                    <h3>Branding Design</h3>
+                    <p>Identidad visual minimalista.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1491897554428-130a60dd4757?q=80&w=600');"></div>
+                    <h3>Web Development</h3>
+                    <p>Interfaces modernas y fluidas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section-padding">
+            <h2 class="section-title">¿Estas <span>interesado?</span></h2>
+            
+            <div class="contact-grid">
+                <div class="contact-form-container">
+                    <form class="glass-form">
+                        <div class="input-group">
+                            <label>Nombre</label>
+                            <input type="text" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="hola@ejemplo.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Mensaje</label>
+                            <textarea rows="4" placeholder="¿Cómo puedo ayudarte?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d194347.3844101221!2d-3.819619467617482!3d40.437869759451125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422997800a3c81%3A0xc436dec1618c2269!2sMadrid!5e0!3m2!1ses!2ses!4v1712486400000!5m2!1ses!2ses" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 — Inés Pato</p>
+    </footer>
+
+</body>
+</html>
